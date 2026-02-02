@@ -1,0 +1,43 @@
+📌 Descrição
+
+Este projeto foi desenvolvido como desafio final da plataforma DIO, com o objetivo de aplicar conceitos de programação em hardware utilizando a placa Arduino e a linguagem C.
+
+O sistema implementado explora fundamentos da programação embarcada, como controle de portas digitais, uso de estruturas condicionais, laços de repetição e funções, permitindo a integração entre software e hardware em um sistema dedicado.
+
+🎯 Objetivo
+
+Desenvolver um sistema funcional em Arduino que demonstre, na prática, o uso da linguagem C aplicada a microcontroladores, reforçando os conceitos estudados durante o curso.
+
+🛠️ Tecnologias Utilizadas
+
+Arduino
+
+Linguagem C
+
+Arduino IDE
+
+Git & GitHub
+
+📂 Estrutura do Repositório
+📁 projeto-arduino-dio
+ ├── 📄 projeto.ino
+ ├── 📄 README.md
+▶️ Como Executar o Projeto
+
+Abrir o arquivo .ino na Arduino IDE
+
+Conectar a placa Arduino ao computador
+
+Selecionar a placa e a porta correta
+
+Compilar e enviar o código para o Arduino
+
+📚 Aprendizados
+
+Programação em C aplicada a hardware
+
+Conceitos de sistemas embarcados
+
+Uso do Arduino para controle de entradas e saídas
+
+Versionamento de código com GitHub
